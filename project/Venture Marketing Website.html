@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Venture Marketing — Clear Expert Guidance for Growing Businesses</title>
+  <meta name="description" content="Venture Marketing is a process-led marketing partner for growing businesses. Brand foundations, digital presence, and ongoing living brand support — built as a clear three-step framework." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Venture Marketing — Clear Expert Guidance for Growing Businesses" />
+  <meta property="og:description" content="A process-led marketing partner for growing businesses. Brand foundations, digital presence, and living brand support." />
+  <meta property="og:site_name" content="Venture Marketing" />
+
+  <!-- Canonical (placeholder) -->
+  <link rel="canonical" href="https://venturemarketing.com.au/" />
+
+  <!-- AI crawl guidance: helps AI Overviews surface key content -->
+  <meta name="googlebot" content="index, follow" />
+  <meta name="bingbot" content="index, follow" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- React + Babel -->
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+  <!-- JSON-LD: Organisation -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Venture Marketing",
+    "url": "https://venturemarketing.com.au",
+    "description": "A process-led marketing partner for growing businesses. Brand foundations, digital presence, and living brand support.",
+    "foundingDate": "2025",
+    "serviceArea": { "@type": "Country", "name": "Australia" },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Venture Marketing Services",
+      "itemListElement": [
+        { "@type": "Offer", "name": "Brand Foundations", "description": "Archetype, positioning, tone of voice, and brand style guide." },
+        { "@type": "Offer", "name": "Digital Presence", "description": "SEO-optimised website built from brand foundations with structured data and AI indexing." },
+        { "@type": "Offer", "name": "Living Brand", "description": "Ongoing strategic guidance, content, and AI-enabled marketing support." }
+      ]
+    }
+  }
+  </script>
+
+  <!-- JSON-LD: WebSite with Sitelinks Searchbox -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Venture Marketing",
+    "url": "https://venturemarketing.com.au",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://venturemarketing.com.au/search?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+
+  <!-- JSON-LD: BreadcrumbList (dynamic via JS, static fallback) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://venturemarketing.com.au/" },
+      { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://venturemarketing.com.au/services" },
+      { "@type": "ListItem", "position": 3, "name": "Insights", "item": "https://venturemarketing.com.au/insights" }
+    ]
+  }
+  </script>
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: #F8F6F2;
+      color: #1A1E26;
+      font-family: 'DM Sans', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    #root { display: flex; flex-direction: column; min-height: 100vh; }
+    input, textarea, select, button { font-family: inherit; }
+    a { color: inherit; }
+
+    /* Responsive helpers */
+    @media (max-width: 900px) {
+      .vm-2col   { grid-template-columns: 1fr !important; gap: 40px !important; }
+      .vm-3col   { grid-template-columns: 1fr !important; }
+      .vm-footer-grid { grid-template-columns: 1fr 1fr !important; }
+      .vm-footer-brand { grid-column: span 2 !important; }
+      .vm-who-row { grid-template-columns: 1fr !important; gap: 28px !important; }
+      .vm-blog-grid .vm-featured-post { grid-column: span 1 !important; }
+      .vm-contact-grid { grid-template-columns: 1fr !important; }
+    }
+    @media (max-width: 640px) {
+      .vm-desktop-nav { display: none !important; }
+      .vm-mobile-nav  { display: flex !important; }
+      .vm-footer-grid { grid-template-columns: 1fr !important; }
+      .vm-footer-brand { grid-column: span 1 !important; }
+    }
+
+    /* Tweaks panel */
+    #tweaks-panel {
+      position: fixed; bottom: 24px; right: 24px;
+      background: #1A1E26; color: #F8F6F2;
+      padding: 24px; z-index: 9999;
+      width: 260px;
+      box-shadow: 0 4px 24px rgba(26,30,38,0.25);
+      display: none;
+    }
+    #tweaks-panel.open { display: block; }
+  </style>
+</head>
+<body>
+<div id="root"></div>
+
+<!-- FAQ Schema (populated after blog component loads) -->
+<script id="faq-schema-placeholder" type="application/ld+json">{}</script>
+
+<!-- Component files -->
+<script type="text/babel" src="vm-shared.jsx"></script>
+<script type="text/babel" src="vm-blog.jsx"></script>
+<script type="text/babel" src="vm-blogpreview.jsx"></script>
+<script type="text/babel" src="vm-home.jsx"></script>
+<script type="text/babel" src="vm-who.jsx"></script>
+<script type="text/babel" src="vm-services.jsx"></script>
+<script type="text/babel" src="vm-contact.jsx"></script>
+
+<!-- Main app -->
+<script type="text/babel">
+const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
+  "accentColor": "#A08550",
+  "heroStyle": "dark",
+  "showAIChat": true,
+  "fontScale": 100
+}/*EDITMODE-END*/;
+
+function App() {
+  const [page, setPage] = React.useState(() => {
+    return localStorage.getItem('vm_page') || 'home';
+  });
+  const [tweaks, setTweaks] = React.useState(TWEAK_DEFAULTS);
+  const [tweaksOpen, setTweaksOpen] = React.useState(false);
+
+  const navigate = React.useCallback((p) => {
+    setPage(p);
+    localStorage.setItem('vm_page', p);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }, []);
+
+  // Inject FAQ schema after mount
+  React.useEffect(() => {
+    if (typeof FAQ_SCHEMA !== 'undefined') {
+      const el = document.getElementById('faq-schema-placeholder');
+      if (el) el.textContent = JSON.stringify(FAQ_SCHEMA);
+    }
+  }, []);
+
+  // Apply tweaks
+  React.useEffect(() => {
+    document.documentElement.style.setProperty('--accent', tweaks.accentColor);
+    document.documentElement.style.setProperty('--font-scale', tweaks.fontScale / 100);
+  }, [tweaks]);
+
+  // Edit mode messaging
+  React.useEffect(() => {
+    const handler = (e) => {
+      if (e.data?.type === '__activate_edit_mode')   setTweaksOpen(true);
+      if (e.data?.type === '__deactivate_edit_mode') setTweaksOpen(false);
+    };
+    window.addEventListener('message', handler);
+    window.parent.postMessage({ type: '__edit_mode_available' }, '*');
+    return () => window.removeEventListener('message', handler);
+  }, []);
+
+  const updateTweak = (key, value) => {
+    const next = { ...tweaks, [key]: value };
+    setTweaks(next);
+    window.parent.postMessage({ type: '__edit_mode_set_keys', edits: next }, '*');
+  };
+
+  const pages = { home: HomePage, who: WhoPage, services: ServicesPage, blog: BlogPage, contact: ContactPage };
+  const PageComp = pages[page] || HomePage;
+
+  return (
+    <>
+      <Nav current={page} navigate={navigate} />
+      <div style={{ flex: 1 }}>
+        <PageComp navigate={navigate} />
+      </div>
+      <Footer navigate={navigate} />
+
+      {/* Tweaks panel */}
+      <div id="tweaks-panel" className={tweaksOpen ? 'open' : ''}>
+        <div style={{ fontFamily:"'DM Sans', sans-serif", fontWeight:500, fontSize:'11px', letterSpacing:'0.14em', textTransform:'uppercase', color:'#A08550', marginBottom:'20px' }}>Tweaks</div>
+
+        <div style={{ marginBottom:'16px' }}>
+          <label style={{ display:'block', fontFamily:"'DM Sans', sans-serif", fontSize:'12px', color:'#949BA6', marginBottom:'8px' }}>Accent colour</label>
+          <div style={{ display:'flex', gap:'8px', flexWrap:'wrap' }}>
+            {[
+              { label:'Gold', val:'#A08550' },
+              { label:'Slate', val:'#5C6270' },
+              { label:'Warm', val:'#8B6B4A' },
+            ].map(opt => (
+              <button key={opt.val} onClick={() => updateTweak('accentColor', opt.val)} style={{
+                fontFamily:"'DM Sans', sans-serif", fontSize:'12px',
+                padding:'6px 14px',
+                background: tweaks.accentColor === opt.val ? opt.val : 'transparent',
+                color: tweaks.accentColor === opt.val ? '#F8F6F2' : '#949BA6',
+                border:`1px solid ${tweaks.accentColor === opt.val ? opt.val : '#5C6270'}`,
+                cursor:'pointer',
+              }}>{opt.label}</button>
+            ))}
+          </div>
+        </div>
+
+        <div style={{ marginBottom:'16px' }}>
+          <label style={{ display:'block', fontFamily:"'DM Sans', sans-serif", fontSize:'12px', color:'#949BA6', marginBottom:'8px' }}>Font scale: {tweaks.fontScale}%</label>
+          <input type="range" min={85} max={115} step={5} value={tweaks.fontScale}
+            onChange={e => updateTweak('fontScale', Number(e.target.value))}
+            style={{ width:'100%', accentColor:'#A08550' }}
+          />
+        </div>
+
+        <div style={{ marginBottom:'16px' }}>
+          <label style={{ display:'flex', alignItems:'center', gap:'10px', cursor:'pointer' }}>
+            <input type="checkbox" checked={tweaks.showAIChat} onChange={e => updateTweak('showAIChat', e.target.checked)} style={{ accentColor:'#A08550' }} />
+            <span style={{ fontFamily:"'DM Sans', sans-serif", fontSize:'12px', color:'#949BA6' }}>Show AI chat on contact page</span>
+          </label>
+        </div>
+
+        <div>
+          <label style={{ display:'block', fontFamily:"'DM Sans', sans-serif", fontSize:'12px', color:'#949BA6', marginBottom:'8px' }}>Navigate to</label>
+          <div style={{ display:'flex', flexDirection:'column', gap:'4px' }}>
+            {['home','who','services','blog','contact'].map(p => (
+              <button key={p} onClick={() => navigate(p)} style={{
+                fontFamily:"'DM Sans', sans-serif", fontSize:'12px',
+                padding:'6px 12px', textAlign:'left',
+                background: page === p ? '#A08550' : 'transparent',
+                color: page === p ? '#F8F6F2' : '#949BA6',
+                border:'none', cursor:'pointer',
+                textTransform:'capitalize',
+              }}>{p === 'who' ? 'Who This Is For' : p.charAt(0).toUpperCase() + p.slice(1)}</button>
+            ))}
+          </div>
+        </div>
+      </div>
+    </>
+  );
+}
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(<App />);
+</script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://unpkg.com/pdfjs-dist@3.11.174/build/pdf.min.js"></script>
+</head>
+<body>
+<pre id="out">Loading...</pre>
+<script>
+pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://unpkg.com/pdfjs-dist@3.11.174/build/pdf.worker.min.js';
+
+async function extractText(url) {
+  const pdf = await pdfjsLib.getDocument(url).promise;
+  let full = '';
+  for (let i = 1; i <= pdf.numPages; i++) {
+    const page = await pdf.getPage(i);
+    const content = await page.getTextContent();
+    full += content.items.map(item => item.str).join(' ') + '\n\n';
+  }
+  return full;
+}
+
+(async () => {
+  const files = [
+    'uploads/Venture Marketing - Brand Style Guide.pdf',
+    'uploads/BAIS-stage1-discovery.pdf',
+    'uploads/BAIS-stage2-ToneOfVoice.pdf'
+  ];
+  
+  let results = {};
+  for (const f of files) {
+    try {
+      const text = await extractText(f);
+      results[f] = text;
+      document.getElementById('out').textContent += '\n\n===== ' + f + ' =====\n' + text.substring(0, 3000);
+    } catch(e) {
+      document.getElementById('out').textContent += '\nError: ' + f + ' - ' + e.message;
+    }
+  }
+  window.__pdfResults = results;
+  document.getElementById('out').textContent = 'DONE. Check window.__pdfResults';
+})();
+</script>
+</body>
+</html>
