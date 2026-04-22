@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Venture Marketing</title>
+  <meta name="description" content="Book a call with Venture Marketing or chat with our AI guide to work out whether we are the right fit and what a useful next step looks like." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <link rel="canonical" href="https://venturemarketing.com.au/contact.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Contact — Venture Marketing" />
+  <meta property="og:description" content="Book a call or chat with our AI guide to find your next marketing step." />
+  <meta property="og:site_name" content="Venture Marketing" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://venturemarketing.com.au/" },
+      { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://venturemarketing.com.au/contact.html" }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<!-- ── Header / Nav ──────────────────────────────────────────── -->
+<header class="site-header">
+  <div class="nav-inner">
+    <a href="index.html" class="logo" aria-label="Venture Marketing home">
+      <svg width="46" height="46" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs><clipPath id="vcc"><circle cx="32" cy="32" r="21.5"/></clipPath></defs>
+        <circle cx="32" cy="32" r="21.5" stroke="#1A1E26" stroke-width="1.8" fill="none"/>
+        <path d="M32,1 L34.2,10 L32,12.5 L29.8,10 Z" fill="#1A1E26"/>
+        <path d="M63,32 L53,29.8 L51,32 L53,34.2 Z" fill="#1A1E26"/>
+        <path d="M1,32 L11,29.8 L13,32 L11,34.2 Z" fill="#1A1E26"/>
+        <path d="M10,12 L32,55 L54,12 L45,12 L32,43 L19,12 Z" fill="#1A1E26" clip-path="url(#vcc)"/>
+        <path d="M32,17 L33.6,23.5 L39,25.5 L33.6,27.5 L32,34 L30.4,27.5 L25,25.5 L30.4,23.5 Z" fill="#A08550"/>
+      </svg>
+      <div class="logo-wordmark">
+        <span class="logo-venture" style="color:#1A1E26;">Venture</span>
+        <span class="logo-marketing" style="color:#1A1E26;">Marketing</span>
+      </div>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="who.html"      class="nav-link">Who This Is For</a>
+      <a href="services.html" class="nav-link">Services</a>
+      <a href="insights.html" class="nav-link">Insights</a>
+      <a href="contact.html"  class="nav-link active">Contact</a>
+      <a href="contact.html"  class="btn btn-primary" style="padding:10px 22px;font-size:13px;">Book a Call</a>
+    </nav>
+    <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="nav-mobile" id="nav-mobile" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="who.html">Who This Is For</a>
+    <a href="services.html">Services</a>
+    <a href="insights.html">Insights</a>
+    <a href="contact.html" class="active">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <span class="label">Contact</span>
+      <h1>Let's work out what your marketing needs next.</h1>
+      <p>Book a call and we will help you get clear on what matters most. Or start a conversation with our AI guide below if you prefer to explore first.</p>
+    </div>
+  </section>
+
+  <!-- Option tabs -->
+  <section style="background:#EDE9E3;border-bottom:1px solid #D4D0C9;">
+    <div style="max-width:1200px;margin:0 auto;padding:0 32px;">
+      <div class="contact-tabs">
+        <div class="contact-tab" id="tab-form" style="background:#F8F6F2;border-right:1px solid #D4D0C9;">
+          <div class="contact-tab-num">Option 01</div>
+          <div class="contact-tab-title" style="color:#1A1E26;">Book a Call</div>
+          <div class="contact-tab-sub" style="color:#5C6270;">Speak directly with the team</div>
+        </div>
+        <button class="contact-tab" id="tab-chat" onclick="openChat()" style="background:#F8F6F2;cursor:pointer;">
+          <div class="contact-tab-num">Option 02</div>
+          <div class="contact-tab-title" id="tab-chat-title" style="color:#1A1E26;">Chat with Our AI Guide</div>
+          <div class="contact-tab-sub" style="color:#5C6270;">Explore whether we're a fit first</div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main content -->
+  <section style="background:#F8F6F2;">
+    <div class="section-inner-md">
+      <div id="contact-grid" style="display:grid;grid-template-columns:560px 1fr;gap:64px;align-items:start;" class="contact-grid">
+
+        <!-- Booking form -->
+        <div id="form-area">
+          <div id="form-wrap">
+            <span class="label">Book a call</span>
+            <h2 style="font-size:28px;margin:0 0 8px;letter-spacing:-0.01em;">Tell us a little about where you are.</h2>
+            <p style="font-size:14px;color:#5C6270;margin:0 0 36px;line-height:1.7;">We will review your message and follow up with a clear suggestion for a useful next step.</p>
+            <form id="enquiry-form" style="display:flex;flex-direction:column;gap:20px;" novalidate>
+              <div class="form-field">
+                <label class="form-label" for="name">Your name *</label>
+                <input class="form-input" type="text" id="name" name="name" required autocomplete="name" />
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="email">Email address *</label>
+                <input class="form-input" type="email" id="email" name="email" required autocomplete="email" />
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="business">Business name</label>
+                <input class="form-input" type="text" id="business" name="business" autocomplete="organization" />
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="how">How can we help? *</label>
+                <select class="form-select" id="how" name="how" required>
+                  <option value="">Select an option</option>
+                  <option value="brand">Brand Foundations — starting from scratch or rebranding</option>
+                  <option value="website">Digital Presence — new or rebuilt website</option>
+                  <option value="ongoing">Living Brand — ongoing support and guidance</option>
+                  <option value="unsure">Not sure — help me work out where to start</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="message">Anything else useful to know</label>
+                <textarea class="form-textarea" id="message" name="message" rows="4"></textarea>
+              </div>
+              <div style="padding-top:8px;">
+                <button type="submit" class="btn btn-primary" style="width:100%;padding:16px 28px;text-align:center;">Send Enquiry</button>
+                <p class="form-hint">We will respond within one business day with a clear suggestion for a useful next step.</p>
+              </div>
+            </form>
+          </div>
+          <!-- Success state (hidden) -->
+          <div id="form-success" style="display:none;padding:48px;background:#EDE9E3;">
+            <div style="font-family:'DM Sans',sans-serif;font-weight:500;font-size:11px;color:#A08550;letter-spacing:0.14em;text-transform:uppercase;margin-bottom:16px;">Enquiry received</div>
+            <h2 style="font-size:28px;margin:0 0 16px;letter-spacing:-0.01em;">We will be in touch shortly.</h2>
+            <p style="font-size:15px;color:#5C6270;line-height:1.75;margin:0;">Your enquiry has been received. We will review it and follow up within one business day with a clear suggestion for a useful next step.</p>
+          </div>
+        </div>
+
+        <!-- Chat panel (hidden by default) / prompt to open -->
+        <div id="chat-area">
+          <!-- Prompt to open chat -->
+          <div id="chat-prompt" style="padding-top:40px;">
+            <div style="background:#EDE9E3;padding:40px;text-align:center;">
+              <div style="font-family:'DM Sans',sans-serif;font-weight:500;font-size:11px;color:#A08550;letter-spacing:0.14em;text-transform:uppercase;margin-bottom:12px;">Prefer to explore first?</div>
+              <h3 style="font-family:'Cormorant Garamond',serif;font-weight:400;font-size:24px;color:#1A1E26;margin:0 0 12px;letter-spacing:-0.01em;">Chat with our AI guide.</h3>
+              <p style="font-size:14px;color:#5C6270;line-height:1.7;margin:0 0 24px;">Not ready to book a call? Ask our AI guide a question about the process or whether we are the right fit for your situation.</p>
+              <button class="btn btn-primary" onclick="openChat()">Start a Conversation</button>
+            </div>
+          </div>
+
+          <!-- Chat panel (hidden initially) -->
+          <div id="chat-panel" style="display:none;position:sticky;top:88px;">
+            <span class="label">AI guide</span>
+            <h2 style="font-family:'Cormorant Garamond',serif;font-size:22px;margin:0 0 4px;letter-spacing:-0.01em;">Chat with us</h2>
+            <p style="font-size:13px;color:#5C6270;margin:0 0 20px;line-height:1.65;">Our AI guide can help you understand whether Venture Marketing is a good fit, and what a useful next step might look like.</p>
+            <div class="chat-box">
+              <div class="chat-messages" id="chat-messages">
+                <div class="chat-bubble assistant">Hello. I'm here to help you work out whether Venture Marketing is a good fit — and what a useful next step might look like. What's on your mind?</div>
+              </div>
+              <div class="chat-input-row">
+                <textarea class="chat-input" id="chat-input" placeholder="Type your message…" rows="2" aria-label="Your message"></textarea>
+                <button class="chat-send" id="chat-send" disabled>Send</button>
+              </div>
+            </div>
+            <p class="chat-disclaimer">This is a demonstration of the AI guide interface. For detailed advice, book a call with our team.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ── Footer ────────────────────────────────────────────────── -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <svg width="46" height="46" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs><clipPath id="vccf"><circle cx="32" cy="32" r="21.5"/></clipPath></defs>
+            <circle cx="32" cy="32" r="21.5" stroke="#F8F6F2" stroke-width="1.8" fill="none"/>
+            <path d="M32,1 L34.2,10 L32,12.5 L29.8,10 Z" fill="#F8F6F2"/>
+            <path d="M63,32 L53,29.8 L51,32 L53,34.2 Z" fill="#F8F6F2"/>
+            <path d="M1,32 L11,29.8 L13,32 L11,34.2 Z" fill="#F8F6F2"/>
+            <path d="M10,12 L32,55 L54,12 L45,12 L32,43 L19,12 Z" fill="#F8F6F2" clip-path="url(#vccf)"/>
+            <path d="M32,17 L33.6,23.5 L39,25.5 L33.6,27.5 L32,34 L30.4,27.5 L25,25.5 L30.4,23.5 Z" fill="#A08550"/>
+          </svg>
+          <div class="logo-wordmark">
+            <span class="logo-venture" style="color:#F8F6F2;">Venture</span>
+            <span class="logo-marketing" style="color:#F8F6F2;">Marketing</span>
+          </div>
+        </a>
+        <p>Clear expert guidance, delivered with calm assurance and practical support.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <a href="index.html">Home</a>
+        <a href="who.html">Who This Is For</a>
+        <a href="services.html">Services</a>
+        <a href="insights.html">Insights</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Get in touch</h4>
+        <a href="contact.html">Book a call</a>
+        <button onclick="openChat()" style="background:none;border:none;cursor:pointer;color:#949BA6;font-size:14px;padding:5px 0;font-family:'DM Sans',sans-serif;text-align:left;transition:color 0.15s;" onmouseover="this.style.color='#F8F6F2'" onmouseout="this.style.color='#949BA6'">Chat with us</button>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <script>document.write(new Date().getFullYear())</script> Venture Marketing. All rights reserved.</span>
+      <span>Privacy Policy · Terms</span>
+    </div>
+  </div>
+</footer>
+
+<style>
+  @media (max-width: 900px) {
+    #contact-grid { grid-template-columns: 1fr !important; }
+  }
+</style>
+<script src="js/main.js"></script>
+<script>
+(function () {
+  'use strict';
+
+  /* ── Chat open/close ──────────────────────────────────────── */
+  window.openChat = function () {
+    document.getElementById('chat-prompt').style.display = 'none';
+    document.getElementById('chat-panel').style.display  = 'block';
+    document.getElementById('tab-chat').style.background = '#1A1E26';
+    document.getElementById('tab-chat-title').style.color = '#F8F6F2';
+    document.getElementById('chat-input').focus();
+    /* Shift grid to equal columns when chat opens */
+    document.getElementById('contact-grid').style.gridTemplateColumns = '1fr 1fr';
+  };
+
+  /* ── Chat send enable/disable ─────────────────────────────── */
+  var chatInput = document.getElementById('chat-input');
+  var chatSend  = document.getElementById('chat-send');
+  var chatMessages = document.getElementById('chat-messages');
+
+  chatInput.addEventListener('input', function () {
+    chatSend.disabled = !this.value.trim();
+    chatSend.style.background = this.value.trim() ? '#1A1E26' : '#EDE9E3';
+    chatSend.style.color      = this.value.trim() ? '#F8F6F2' : '#949BA6';
+  });
+
+  chatInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' && !e.shiftKey) {
+      e.preventDefault();
+      sendMessage();
+    }
+  });
+
+  chatSend.addEventListener('click', sendMessage);
+
+  /* Placeholder responses — demonstrating the conversation flow */
+  var placeholderResponses = [
+    "That's a useful starting point. To help you understand what might be most relevant, could you tell me a little more about your current situation — are you working from an established brand, or is the foundation still being built?",
+    "That makes sense. Based on what you've described, the most useful entry point is likely Brand Foundations — getting clear on positioning and tone before anything else. Would it be helpful to talk through what that process looks like?",
+    "A call with the team would give you a much clearer picture than I can here. It's a straightforward conversation — no obligation, no pitch. Would you like to use the form on the left to send through an enquiry?",
+  ];
+  var responseIndex = 0;
+
+  function sendMessage() {
+    var text = chatInput.value.trim();
+    if (!text) return;
+
+    appendBubble(text, 'user');
+    chatInput.value = '';
+    chatSend.disabled = true;
+    chatSend.style.background = '#EDE9E3';
+    chatSend.style.color = '#949BA6';
+
+    /* Show typing indicator */
+    var typing = document.createElement('div');
+    typing.className = 'chat-typing';
+    typing.innerHTML = '<span></span><span></span><span></span>';
+    chatMessages.appendChild(typing);
+    scrollChat();
+
+    /* Simulate a response after a short delay */
+    setTimeout(function () {
+      chatMessages.removeChild(typing);
+      var reply = placeholderResponses[responseIndex % placeholderResponses.length];
+      responseIndex++;
+      appendBubble(reply, 'assistant');
+    }, 1200 + Math.random() * 600);
+  }
+
+  function appendBubble(text, role) {
+    var bubble = document.createElement('div');
+    bubble.className = 'chat-bubble ' + role;
+    bubble.textContent = text;
+    chatMessages.appendChild(bubble);
+    scrollChat();
+  }
+
+  function scrollChat() {
+    chatMessages.scrollTop = chatMessages.scrollHeight;
+  }
+
+  /* ── Form submission ──────────────────────────────────────── */
+  var form    = document.getElementById('enquiry-form');
+  var formWrap   = document.getElementById('form-wrap');
+  var formSuccess = document.getElementById('form-success');
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
+    formWrap.style.display    = 'none';
+    formSuccess.style.display = 'block';
+  });
+
+})();
+</script>
+</body>
+</html>
